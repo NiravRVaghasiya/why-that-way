@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Environment / secrets — never commit real keys
+.env
+.env.*
+!.env.example
+
+# Local data / run outputs
+runs/
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
